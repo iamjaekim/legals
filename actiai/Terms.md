@@ -1,6 +1,6 @@
 **Terms & Conditions**  
 
-These terms and conditions apply to the ActiAI app (hereby referred to as "Application") for mobile devices that was created by (hereby referred to as "Service Provider") as a Free service.
+These terms and conditions apply to the ActiAI app (hereby referred to as "Application") for mobile devices that was created by Jae Wook Kim (hereby referred to as "Service Provider") as a Free service.
 
 Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms prior to using the Application. Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
 
@@ -26,7 +26,7 @@ These terms and conditions are effective as of 2025-09-04
 
 **Contact Us**
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at .
+If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider by opening an issue at https://github.com/iamjaekim/legals/issues.
 
 * * *
 
