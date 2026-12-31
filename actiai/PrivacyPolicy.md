@@ -10,13 +10,17 @@ On iOS version 2.0.0 and later, Apple MapKit processes the place names you enter
 
 If you tap Current location, the app asks for permission to use your location while the app is in use. Approximate location is requested by default, and you can choose whether to share your precise location. The app reads your location once for that request; it does not track your location in the background. Your device turns the location into a city name using Apple’s geocoding service, and Apple WeatherKit uses the coordinates to retrieve that city’s forecast. The Service Provider does not receive or store your location. If you do not grant permission, you can still search for a city by name, and you can change the permission at any time in Settings.
 
+**Notifications (iOS 2.3.0 and later)**
+
+If you tap the bell on a result, the app asks for permission to send notifications and then reminds you about 30 minutes before a good time in that one city. These are local notifications: your iPhone schedules them from the forecast the app already retrieved, and no push server is used. The city you follow is stored only on your device. Nothing about your notifications is sent to the Service Provider. You can turn the reminder off in the app’s Settings, and turn notifications off at any time in your iPhone’s Settings.
+
 **Earlier versions**
 
 Earlier versions and versions on other platforms that use the legacy service may send place queries and selected coordinates through Cloudflare Workers to OpenWeather to look up places and retrieve forecasts. The legacy service may cache those lookups to serve repeat requests. Where an older version requests a generated explanation, weather and activity context may also be processed through a Worker and Google Gemini to produce it.
 
 **What is stored on your device?**
 
-The app stores the following on your device so you can reuse them: preferences such as temperature unit, language and activity; recent place searches; favorite cities; and the last place you checked. To show Home Screen and Lock Screen widgets, the app shares a short forecast summary and the names of your favorite cities with its widget on the same device. This data is not sent to the Service Provider. Uninstalling the app removes its local app data from the device.
+The app stores the following on your device so you can reuse them: preferences such as temperature unit, language and activity; recent place searches; favorite cities; the last place you checked; the city you follow for notifications; and simple usage counts (such as how many days the app was used) that help the app decide when to show things. To show Home Screen and Lock Screen widgets, the app shares a short forecast summary and the names of your favorite cities with its widget on the same device. This data is not sent to the Service Provider. Uninstalling the app removes its local app data from the device.
 
 **Sharing**
 
@@ -36,7 +40,7 @@ Location, place searches and forecast requests are processed only by the Apple s
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to their Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This policy was last updated on 2026-12-30.
+This policy was last updated on 2026-12-31.
 
 **Your Consent**
 
