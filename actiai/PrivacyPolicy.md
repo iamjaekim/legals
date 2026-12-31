@@ -12,7 +12,7 @@ If you tap Current location, the app asks for permission to use your location wh
 
 **Notifications (iOS 2.3.0 and later)**
 
-If you tap the bell on a result, the app asks for permission to send notifications and then reminds you about 30 minutes before a good time in that one city. These are local notifications: your iPhone schedules them from the forecast the app already retrieved, and no push server is used. The city you follow is stored only on your device. Nothing about your notifications is sent to the Service Provider. You can turn the reminder off in the app’s Settings, and turn notifications off at any time in your iPhone’s Settings.
+If you tap the bell on a result, the app asks for permission to send notifications and then reminds you about 30 minutes before a good time in that one city. These are local notifications: your iPhone schedules them from a forecast the app retrieved, and no push server is used. While you follow a city, iOS may also let the app briefly re-check that city’s forecast in the background through Apple WeatherKit, so the reminder can move or be removed when the weather changes; iOS decides when this happens, and it does not use your location. The city you follow is stored only on your device. Nothing about your notifications is sent to the Service Provider. You can turn the reminder off in the app’s Settings, and turn notifications off at any time in your iPhone’s Settings.
 
 **Earlier versions**
 
